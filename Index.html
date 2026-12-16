@@ -1,121 +1,126 @@
-:root {
-  --bg: #FAF7F2;            /* фон страницы */
-  --text: #2E3440;          /* основной текст */
-  --text-muted: #4B5260;    /* второстепенный текст */
-  --white: #FFFFFF;
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Опора — частная реабилитация</title>
+<meta name="description" content="Частный центр восстановления после травм, операций и болезней. Индивидуальная программа и внимательные специалисты.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-  --brand: #4A8B8B;         /* тил: декор, обводки */
-  --brand-dark: #35706F;    /* тил для мелкого текста */
-  --green: #6B8F71;         /* шалфей: декор, подчёркивания */
-  --green-dark: #4F7356;    /* цены */
-  --green-btn: #8FB596;     /* кнопки */
-  --green-btn-hover: #A3C4A9;
-  --green-soft: #E4EDE3;    /* мягкие зелёные блоки */
-  --green-tint: #EEF3EC;    /* лёгкий зелёный фон карточек */
-  --line: #E1E8DE;          /* границы карточек */
-  --field-border: #7C828D;  /* границы полей формы */
+<header class="wrap header">
+  <a class="logo" href="#top"><span class="logo__dot"></span><span class="logo__name">Опора</span></a>
+  <nav class="nav" aria-label="Основное меню">
+    <a class="nav__link" href="#directions">Направления</a>
+    <a class="nav__link" href="#process">Как мы работаем</a>
+    <a class="nav__link" href="#prices">Стоимость</a>
+    <a class="nav__link" href="#contacts">Контакты</a>
+    <a class="btn" href="#contacts">Записаться</a>
+  </nav>
+</header>
 
-  --font-body: 'Inter', system-ui, sans-serif;
-  --font-head: 'Lora', Georgia, serif;
-  --radius: 20px;
-}
+<main id="top">
 
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--font-body);
-  font-size: 17px;
-  line-height: 1.6;
-}
-h1, h2, h3, p { margin: 0; }
-h1, h2, h3 { font-family: var(--font-head); font-weight: 500; line-height: 1.15; letter-spacing: -0.01em; }
-h2 { font-size: clamp(30px, 4vw, 42px); margin-bottom: 48px; }
-h3 { font-size: 22px; margin-bottom: 10px; }
-a { color: inherit; }
-:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Частная реабилитация</p>
+        <h1 class="hero__title">Возвращаем движение, силы и уверенность</h1>
+        <p class="hero__lead">Частный центр восстановления после травм, операций и болезней. Индивидуальная программа, внимательные специалисты и спокойная обстановка.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#contacts">Записаться на консультацию</a>
+          <a class="link" href="#directions">Смотреть направления</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <svg class="hero__art" viewBox="0 0 400 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <circle cx="300" cy="120" r="170" fill="none" stroke="#4A8B8B" stroke-width="2" opacity=".55"/>
+          <circle cx="300" cy="120" r="115" fill="none" stroke="#6B8F71" stroke-width="2" opacity=".6"/>
+          <circle cx="300" cy="120" r="60" fill="#6B8F71" opacity=".35"/>
+          <circle cx="70" cy="300" r="26" fill="#8FB596" opacity=".6"/>
+        </svg>
+        <div class="hero__card">
+          <p class="eyebrow">Команда на каждого пациента</p>
+          <p>Врач-реабилитолог, инструктор ЛФК, психолог — одна программа и один план.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-.wrap { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
-.section { padding: 96px 0; }
-.section--white { background: var(--white); }
-.section--soft { background: var(--green-soft); }
-.section--flush-top { padding-top: 0; }
-.muted { color: var(--text-muted); }
+  <section class="section section--white" id="directions">
+    <div class="wrap">
+      <p class="eyebrow">Что мы восстанавливаем</p>
+      <h2>Направления реабилитации</h2>
+      <div class="grid">
+        <article class="card card--tint"><div class="num">01</div><h3>Неврологическая</h3><p class="muted">Восстановление после инсульта, черепно-мозговых травм и других неврологических состояний.</p></article>
+        <article class="card card--tint"><div class="num">02</div><h3>Ортопедическая</h3><p class="muted">Возвращение подвижности после переломов, операций на суставах и позвоночнике.</p></article>
+        <article class="card card--tint"><div class="num">03</div><h3>Кардиореабилитация</h3><p class="muted">Безопасное повышение нагрузки после инфаркта, операций на сердце и сосудах.</p></article>
+        <article class="card card--tint"><div class="num">04</div><h3>Психологическая поддержка</h3><p class="muted">Работа с тревогой, усталостью и мотивацией на пути к восстановлению.</p></article>
+      </div>
+    </div>
+  </section>
 
-.eyebrow {
-  margin-bottom: 16px;
-  font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
-  color: var(--brand-dark);
-}
-.btn {
-  display: inline-flex; align-items: center; justify-content: center;
-  min-height: 48px; padding: 0 28px;
-  border: 0; border-radius: 999px;
-  background: var(--green-btn); color: var(--text);
-  font-family: inherit; font-size: 16px; font-weight: 600; text-decoration: none; cursor: pointer;
-}
-.btn:hover { background: var(--green-btn-hover); }
-.link {
-  font-weight: 600;
-  text-decoration: underline; text-decoration-color: var(--green);
-  text-decoration-thickness: 2px; text-underline-offset: 6px;
-}
+  <section class="section section--soft" id="process">
+    <div class="wrap">
+      <p class="eyebrow">Как мы работаем</p>
+      <h2>Программа строится вокруг вас</h2>
+      <div class="grid">
+        <div><div class="num">1</div><h3>Консультация</h3><p>Врач изучает историю болезни и ваши цели.</p></div>
+        <div><div class="num">2</div><h3>План</h3><p>Составляем индивидуальную программу по этапам.</p></div>
+        <div><div class="num">3</div><h3>Занятия</h3><p>Работаем со специалистами в комфортном для вас темпе.</p></div>
+        <div><div class="num">4</div><h3>Контроль</h3><p>Отслеживаем динамику и корректируем план.</p></div>
+      </div>
+    </div>
+  </section>
 
-.header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-top: 24px; padding-bottom: 24px; }
-.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.logo__dot { width: 14px; height: 14px; border-radius: 50%; background: var(--brand); }
-.logo__name { font-family: var(--font-head); font-size: 26px; font-weight: 600; }
-.nav { display: flex; align-items: center; flex-wrap: wrap; gap: 28px; }
-.nav__link { font-size: 15px; text-decoration: none; }
-.nav__link:hover { color: var(--brand-dark); }
+  <section class="section" id="prices">
+    <div class="wrap">
+      <p class="eyebrow">Прозрачные условия</p>
+      <h2>Стоимость</h2>
+      <div class="grid grid--wide">
+        <article class="card"><h3>Первичная консультация</h3><p class="muted">Осмотр, оценка состояния и рекомендации.</p><p class="price">[ЦЕНА] ₽</p><a class="link" href="#contacts">Записаться</a></article>
+        <article class="card card--soft"><h3>Курс восстановления</h3><p>Индивидуальный курс занятий со специалистами.</p><p class="price">[ЦЕНА] ₽</p><a class="link" href="#contacts">Записаться</a></article>
+        <article class="card"><h3>Программа под ключ</h3><p class="muted">Полное сопровождение на всех этапах восстановления.</p><p class="price">[ЦЕНА] ₽</p><a class="link" href="#contacts">Записаться</a></article>
+      </div>
+    </div>
+  </section>
 
+  <section class="section section--flush-top" id="contacts">
+    <div class="wrap contacts">
+      <div>
+        <p class="eyebrow">Контакты</p>
+        <h2 class="contacts__title">Запишитесь на консультацию</h2>
+        <p class="muted contacts__lead">Оставьте контакты — мы перезвоним и подберём удобное время.</p>
+        <div class="contacts__list">
+          <p><strong>Адрес:</strong> [АДРЕС]</p>
+          <p><strong>Телефон:</strong> [ТЕЛЕФОН]</p>
+          <p><strong>Почта:</strong> [EMAIL]</p>
+          <p><strong>Часы работы:</strong> [ЧАСЫ РАБОТЫ]</p>
+        </div>
+      </div>
+      <form class="card form" id="lead-form">
+        <label class="field">Ваше имя<input class="input" type="text" name="name" placeholder="Как к вам обращаться" required></label>
+        <label class="field">Телефон<input class="input" type="tel" name="phone" placeholder="+7" required></label>
+        <label class="field">Коротко о ситуации<input class="input" type="text" name="message" placeholder="Например, восстановление после операции"></label>
+        <button class="btn" type="submit">Отправить заявку</button>
+        <p class="form__status" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
 
-.hero { padding: 56px 0 96px; }
-.hero__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px; align-items: center; }
-.hero__title { font-size: clamp(36px, 5vw, 60px); margin-bottom: 24px; }
-.hero__lead { max-width: 520px; margin-bottom: 36px; font-size: 19px; color: var(--text-muted); }
-.hero__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 28px; }
-.hero__visual { position: relative; min-height: 440px; border-radius: 32px; background: var(--green-soft); overflow: hidden; }
-.hero__art { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.hero__card { position: absolute; left: 24px; right: 24px; bottom: 24px; padding: 24px 28px; border-radius: var(--radius); background: var(--white); }
-.hero__card .eyebrow { margin-bottom: 10px; }
+</main>
 
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p>© Опора — частная реабилитация. Лицензия [НОМЕР ЛИЦЕНЗИИ]</p>
+    <p>Имеются противопоказания. Необходима консультация специалиста.</p>
+  </div>
+</footer>
 
-.grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-.grid--wide { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-.card { padding: 32px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
-.card--tint { background: var(--green-tint); border-color: var(--green-tint); }
-.card--soft { background: var(--green-soft); border-color: var(--green-soft); }
-.num {
-  display: flex; align-items: center; justify-content: center;
-  width: 44px; height: 44px; margin-bottom: 24px;
-  border: 2px solid var(--brand); border-radius: 50%;
-  font-weight: 600;
-}
-.price { margin: 20px 0 24px; font-family: var(--font-head); font-size: 34px; font-weight: 600; color: var(--green-dark); }
-
-
-.contacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px; align-items: start; }
-.contacts__title { margin-bottom: 24px; }
-.contacts__lead { max-width: 440px; margin-bottom: 32px; }
-.contacts__list p { margin-bottom: 8px; }
-.form { display: flex; flex-direction: column; gap: 20px; }
-.field { display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600; }
-.input {
-  width: 100%; height: 48px; padding: 0 16px;
-  border: 1px solid var(--field-border); border-radius: 12px;
-  background: var(--bg); color: var(--text); font-family: inherit; font-size: 16px;
-}
-.form__status { min-height: 1.6em; font-size: 15px; }
-
-.footer { padding: 40px 0; border-top: 4px solid var(--brand); background: var(--text); color: var(--bg); }
-.footer__inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 14px; }
-
-
-@media (max-width: 640px) {
-  .section { padding: 64px 0; }
-  .hero { padding: 32px 0 64px; }
-  .wrap { padding: 0 20px; }
-}
+<script src="js/main.js"></script>
+</body>
+</html>
